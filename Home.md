@@ -14,5 +14,5 @@ Here you will be able to find the team members working on development and our te
 
 * [Roster](https://github.com/ycyao216/cse110-w21-group17/wiki/Meet-the-Team)
 
-* [Values](https://github.com/ycyao216/cse110-w21-group17/wiki/Purpose)
+* [Values](https://github.com/ycyao216/cse110-w21-group17/wiki/Team-Values)
 
