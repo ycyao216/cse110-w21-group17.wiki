@@ -17,27 +17,27 @@
 ## Members
 
 ### Colby Hillers
-* Major: 
-* Year: 
-* College: 
-* Hobbies: 
+* Major: Computer Engineering
+* Year: 2023
+* College: Warren
+* Hobbies: Basketball, Movies, and the Gym
 
-### Bo Ying Su
-* Major: 
-* Year: 
-* College: 
-* Hobbies: 
+### Bo Su
+* Major: Computer Science
+* Year: 2021
+* College: Warren
+* Hobbies: YouTube & Server Admin
 
 ### Yuying Li
-* Major: 
-* Year: 
-* College: 
-* Hobbies: 
+* Major: Math-CS
+* Year: 2022
+* College: Warren
+* Hobbies: N/A
 
 ### Harry You
-* Major: 
-* Year: 
-* College: 
+* Major: Computer Science
+* Year: 2022
+* College: Sixth
 * Hobbies: 
 
 ### Bryan Lee
