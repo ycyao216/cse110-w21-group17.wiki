@@ -7,6 +7,7 @@
 * Year: 2023
 * College: Muir
 * Hobbies: Writing, Reading, Videogames, and Working Out 
+* [GitHub](https://github.com/DanielChenOfficial)
 
 ### Evan Yao
 * Major: Computer Science
