@@ -14,6 +14,7 @@
 * Year: 2023
 * College: Sixth
 * Hobbies: FPS Games, Painting, Golfing
+* [GitHub](https://github.com/ycyao216)
 
 ## Members
 
@@ -22,39 +23,46 @@
 * Year: 2023
 * College: Warren
 * Hobbies: Basketball, Movies, and the Gym
+* [GitHub](https://github.com/colbyhillers)
 
 ### Bo Su
 * Major: Computer Science
 * Year: 2021
 * College: Warren
 * Hobbies: YouTube & Server Admin
+* [GitHub](https://github.com/bobobobosu)
 
 ### Yuying Li
 * Major: Math-CS
 * Year: 2022
 * College: Warren
 * Hobbies: N/A
+* [GitHub](https://github.com/Yuying-li-1)
 
 ### Harry You
 * Major: Computer Science
 * Year: 2022
 * College: Sixth
 * Hobbies: Urbex, Gunpla, Biking
+* [GitHub](https://hcjyou.github.io/)
 
 ### Bryan Lee
 * Major: Computer Science
 * Year: 2021
 * College: Marshall
 * Hobbies: Music, Video Games, and Travelling
+* [GitHub](https://github.com/baquerst)
 
 ### Liam O'Brian
 * Major: Computer Science
 * Year: 2022
 * College: Marshall
 * Hobbies: Twitch, Online Games, Walking
+* [GitHub](https://github.com/chuckmanny20)
 
 ### Kenneth Shin
 * Major: Computer Science
 * Year: 2023
 * College: Warren
 * Hobbies: Skateboarding, Reading, Video Games
+* [GitHub](https://github.com/kbshin01)
