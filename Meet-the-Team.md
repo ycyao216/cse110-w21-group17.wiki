@@ -8,11 +8,11 @@
 * College: Muir
 * Hobbies: Writing, Reading, Videogames, and Working Out 
 
-### Yunchao Yao
-* Major: 
-* Year: 
-* College: 
-* Hobbies: 
+### Evan Yao
+* Major: Computer Science
+* Year: 2023
+* College: Sixth
+* Hobbies: FPS Games, Painting, Golfing
 
 ## Members
 
@@ -38,22 +38,22 @@
 * Major: Computer Science
 * Year: 2022
 * College: Sixth
-* Hobbies: 
+* Hobbies: Urbex, Gunpla, Biking
 
 ### Bryan Lee
-* Major: 
-* Year: 
-* College: 
-* Hobbies: 
+* Major: Computer Science
+* Year: 2021
+* College: Marshall
+* Hobbies: Music, Video Games, and Travelling
 
 ### Liam O'Brian
-* Major: 
-* Year: 
-* College: 
-* Hobbies: 
+* Major: Computer Science
+* Year: 2022
+* College: Marshall
+* Hobbies: Twitch, Online Games, Walking
 
 ### Kenneth Shin
-* Major: 
-* Year: 
-* College: 
-* Hobbies: 
+* Major: Computer Science
+* Year: 2023
+* College: Warren
+* Hobbies: Skateboarding, Reading, Video Games
