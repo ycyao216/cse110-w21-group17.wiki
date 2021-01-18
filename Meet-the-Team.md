@@ -53,7 +53,7 @@
 * Hobbies: Music, Video Games, and Travelling
 * [GitHub](https://github.com/baquerst)
 
-### Liam O'Brian
+### Liam O'Brien
 * Major: Computer Science
 * Year: 2022
 * College: Marshall
