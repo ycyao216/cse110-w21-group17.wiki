@@ -58,7 +58,7 @@
 * Year: 2022
 * College: Marshall
 * Hobbies: Twitch, Online Games, Walking
-* [Personal Web Page](https://chuckmanny20.github.io/CSE110_Lab_2/)
+* [Personal Web Page](https://chuckmanny20.github.io/CSE110_Lab_1/)
 
 ### Kenneth Shin
 * Major: Computer Science
