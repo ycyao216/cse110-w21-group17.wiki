@@ -19,6 +19,8 @@ Here you will be able to find the team members working on development and our te
 
 ## Team Intro Video
 
+( Click on image to open video )
+
 [![video_thumbnail](https://i.ytimg.com/vi/yvfD59PoBHE/maxresdefault.jpg)](https://www.youtube.com/watch?v=yvfD59PoBHE&feature=youtu.be "Group 17 Intro Video Final")
 
 ***
