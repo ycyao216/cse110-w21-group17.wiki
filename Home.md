@@ -13,7 +13,7 @@ Here you will be able to find the team members working on development and our te
 
 ## Team Intro Video
 
-<iframe width="1903" height="768" src="https://www.youtube.com/embed/yvfD59PoBHE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![video_thumbnail](https://i.ytimg.com/vi/yvfD59PoBHE/maxresdefault.jpg)](https://www.youtube.com/watch?v=yvfD59PoBHE&feature=youtu.be "Group 17 Intro Video Final")
 
 ***
 
