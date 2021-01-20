@@ -1,4 +1,4 @@
-# Welcome to Tortellini!
+# Welcome to Team Tortellini!
 
 CSE 110 Group 17 
 
@@ -13,9 +13,7 @@ Here you will be able to find the team members working on development and our te
 
 ## Team Intro Video
 
-<video width="320" height="240" controls>
-  <source src="admin/videos/teamintro.mp4" type="video/mp4">
-</video>
+<iframe width="1903" height="768" src="https://www.youtube.com/embed/yvfD59PoBHE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ***
 
