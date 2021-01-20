@@ -2,6 +2,12 @@
 
 CSE 110 Group 17 
 
+## Theme
+
+Our Theme is going to be Spongebob because of our team name and our love for it as kids.
+
+![Squidward Tortellini Trophy](https://25.media.tumblr.com/tumblr_lkwheyKkpN1qzdul5o1_1280.jpg)
+
 ## Project
 
 Our App is going to be a Pomodoro timer to make your time spent working or studying more efficient. The Pomodoro technique is a time management method where you work fully focused for some time (around 25 minutes), then take a short break (around 3-5 minutes), and repeat until your allotted time is over. After 3-4 short breaks, you take a longer (around 15 minute) break and then restart.
