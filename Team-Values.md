@@ -1,6 +1,6 @@
 ## Group Contract
 
-[Click here](filler)
+[Click here](https://docs.google.com/document/d/1ctj071e_LaU6E87FUM75dARhg7DaHUZ3mEodBOWH1Gw/edit?usp=sharing)
 
 ## General Expected Behavior
 
