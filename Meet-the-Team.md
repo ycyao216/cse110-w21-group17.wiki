@@ -1,8 +1,9 @@
-# Introducing _group17(WIP)_
+# Introducing _Tortellini Pomodoro_
 
 ## Leads
 
 ### Daniel Chen
+![Daniel](source/team-images/Daniel Chen.png)
 * Major: Computer Science
 * Year: 2023
 * College: Muir
