@@ -1,4 +1,6 @@
-# Welcome to Group 17's Project!
+# Welcome to Tortellini!
+
+CSE 110 Group 17 
 
 ## Project
 
@@ -9,6 +11,11 @@ Here you will be able to find the team members working on development and our te
 
 ***
 
+## Team Intro Video
+
+<video width="320" height="240" controls>
+  <source src="/admin/videos/teamintro.mp4" type="video/mp4">
+</video>
 
 ## Navigation
 
