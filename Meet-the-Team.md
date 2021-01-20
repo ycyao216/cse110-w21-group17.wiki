@@ -3,7 +3,7 @@
 ## Leads
 
 ### Daniel Chen
-<img src="https://github.com/ycyao216/cse110-w21-group17/blob/main/source/team-images/Daniel%20Chen.png" align="left" height="150" width="100" >
+<img src="https://github.com/ycyao216/cse110-w21-group17/blob/main/source/team-images/Daniel%20Chen.png" align="center" height="140" width="100" >
 * Major: Computer Science
 * Year: 2023
 * College: Muir
