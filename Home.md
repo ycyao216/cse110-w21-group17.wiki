@@ -14,7 +14,7 @@ Here you will be able to find the team members working on development and our te
 ## Team Intro Video
 
 <video width="320" height="240" controls>
-  <source src="/admin/videos/teamintro.mp4" type="video/mp4">
+  <source src="admin/videos/teamintro.mp4" type="video/mp4">
 </video>
 
 ***
