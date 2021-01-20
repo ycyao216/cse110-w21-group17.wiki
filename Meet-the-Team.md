@@ -3,7 +3,6 @@
 ## Leads
 
 ### Daniel Chen
-![Daniel](https://github.com/ycyao216/cse110-w21-group17/blob/main/source/team-images/Bo%20Ying%20Su%20Pic%201.PNG =250x250)
 * Major: Computer Science
 * Year: 2023
 * College: Muir
