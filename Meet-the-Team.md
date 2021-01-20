@@ -3,7 +3,7 @@
 ## Leads
 
 ### Daniel Chen
-![Daniel](source/team-images/Daniel Chen.png)
+![Daniel](/source/team-images/Daniel Chen.png)
 * Major: Computer Science
 * Year: 2023
 * College: Muir
