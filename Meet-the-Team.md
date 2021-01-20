@@ -1,4 +1,4 @@
-# Introducing _Tortellini Pomodoro_
+# Introducing _Team Tortellini_
 
 ## Leads
 
