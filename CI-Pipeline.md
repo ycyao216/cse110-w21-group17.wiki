@@ -1,5 +1,3 @@
-## Walkthrough Video
-
 ## Step-by-step Walkthrough Document
 
 ## Walkthrough Video
